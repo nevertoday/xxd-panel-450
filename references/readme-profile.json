@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 450｜Fluorescent Dot Type: keeps the photograph above and, below, cuts out its core subject, keeps its photographic detail, and maps it to one fluorescent warm hue from the photo's dominant colour, pushed to high saturation, on a cool grey mid-key ground with pure black. Dot-matrix monospaced type is justified on both sides, breaks open around the centred subject, and interleaves in front of and behind it. The title names a specific object, action or place, with an arrow and a number, and three bottom columns of small gallery-label type. Empty space outweighs image and type, with even margins and no decoration. Text may be any language; Chinese, when used, is simplified, and English only accompanies it, with no reflection. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-450 or asks for a fluorescent cut-out or dot-matrix station type from a photo.",
+  "short_description": "荧光穿字：把照片主体抠成单一荧光暖色，穿进冷灰底上的黑色点阵字",
+  "zh-CN": {
+    "name": "荧光穿字",
+    "tagline": "把照片主体抠成单一荧光暖色，穿进冷灰底上的黑色点阵字。",
+    "look": "上半留着原照片，真实的摄影风貌都在，不往这里加字。下半把核心主体去底抠出，摄影细节还留着，整块收成从照片主色推高的单一荧光暖色，立在中轴上，左右对称，和纯黑的点阵等宽字前后穿插，字压着主体，主体也压着字，底是冷灰的中调，对比强，颜色冷而克制。字像车站显示屏，字行两端对齐，到主体处断开；标题取照片里的具体物件、动作或地点，旁边有箭头和编号，底部并排小字栏，像展签注释，不写感想，文字不限语种，用到中文时用简体，英文只作陪衬。整组图文落在下半中段，空白明显多于图文，上面的空比下面多，页边匀齐，图文不碰边，空白处不加装饰，排成理性的瑞士网格。",
+    "traits": [
+      "单一荧光暖色抠像",
+      "冷灰中调底与纯黑",
+      "点阵等宽字前后穿插",
+      "中轴断开的展签字",
+      "空白多于图文"
+    ],
+    "good": [
+      "轮廓清楚、能单独抠出的一个主体：一个人、一只猫、一把椅子、一辆车",
+      "有一块明显主色的照片，那块颜色会被推成荧光暖色",
+      "一件东西就能代表的场景：路边的一辆车、窗边的一盆植物"
+    ],
+    "poor": [
+      "要在下半留住整条街、整片背景或一群人的需求，设计里只留核心主体",
+      "想要多种颜色、手写字、感想短句，或在空白处加装饰的需求",
+      "想要没有摄影细节的平涂剪影，或字不在主体处断开的需求"
+    ]
+  },
+  "en": {
+    "name": "Fluorescent Dot Type",
+    "tagline": "Cuts the subject out in one fluorescent warm hue and weaves it through black dot-matrix type on cool grey.",
+    "look": "The upper half keeps the photograph, its real photographic look intact and with no words added. The lower half cuts out the core subject, keeps the photographic detail, and maps it to a single fluorescent warm hue taken from the photo's dominant colour and pushed to high saturation; the subject stands on the central axis in symmetrical balance, woven in front of and behind pure black dot-matrix monospaced type, on a cool grey mid-key ground, in strong contrast, the colour cool and restrained. The type resembles a station display: lines are justified at both ends and break open around the subject, the title names a specific object, action or place from the photo, with an arrow and a number, and small columns along the bottom form a gallery label that states no reflection; any language may be used, Chinese is in simplified characters when used, and English only accompanies it. The group sits in the middle of the lower half, empty space clearly greater than image and type, more room above than below, even margins, nothing touching an edge, and no decoration in the blank areas, in a rational Swiss grid.",
+    "traits": [
+      "Single fluorescent warm cut-out",
+      "Cool grey ground and pure black",
+      "Dot-matrix type woven through",
+      "Axis-broken gallery label",
+      "More empty space than type"
+    ],
+    "good": [
+      "One subject with a clear outline that can be cut out: a person, a cat, a chair, a car",
+      "A photo with one obvious dominant colour, which becomes the fluorescent warm hue",
+      "A scene one thing can stand for: a car by a road, a plant by a window"
+    ],
+    "poor": [
+      "Requests to keep a whole street, a full background or a crowd in the lower half, since only the core subject remains",
+      "Requests for several colours, handwritten type, a reflective caption, or decoration in the empty areas",
+      "Requests for a flat silhouette without photographic detail, or for lines that do not break around the subject"
+    ]
+  },
+  "ja": {
+    "name": "蛍光ドット文字",
+    "tagline": "写真の主体を単一の蛍光暖色で切り抜き、冷たい灰地の黒いドット文字に絡めます。",
+    "look": "上半分は元の写真のまま、写りの質感を残し、ここに文字は足しません。下半分では核になる主体を背景から切り抜き、写真の細部は残したまま、写真の主色を強めた単一の蛍光暖色に置き、中軸に左右そろえて立てます。純黒のドットマトリクス等幅文字が主体の前後を通り抜け、文字が主体に重なり、主体も文字に重なり、地は冷たい灰の中間調で、対比は強く、色は冷たく抑えています。文字は駅の案内板のように両端を揃え、主体の位置で行を割り、題は写真の具体的な物か動作か場所を取り、矢印と番号を添え、下に小さな欄を並べた展示の注記で、感想は書かず、言語は自由、中国語なら簡体字、英語は添えだけにし、図と文字は下半分の中ほど、余白のほうが明らかに多く、上の空きが下より広く、周囲の余白は揃えて端に触れず、空きに飾りは置かず、理性的なスイスのグリッドに収めます。",
+    "traits": [
+      "単一の蛍光暖色の切り抜き",
+      "冷たい灰地と純黒",
+      "前後に絡むドット等幅文字",
+      "中軸で割れる展示注記",
+      "図より多い余白"
+    ],
+    "good": [
+      "輪郭がはっきりして単独で切り抜けるもの：人、猫、椅子、車",
+      "主色がはっきりした写真。その色が蛍光の暖色になります",
+      "一つのもので足りる場面：道ばたの車、窓辺の鉢植え"
+    ],
+    "poor": [
+      "下半分に通り全体、背景全体、群衆を残したい場合。残るのは核の主体だけです",
+      "多色、手書き文字、感想の短句、余白の装飾を足したい場合",
+      "写真の細部のない平塗り、または行が主体の位置で割れない文字を望む場合"
+    ]
+  },
+  "ko": {
+    "name": "형광 도트 글자",
+    "tagline": "사진 속 주체를 단일한 형광 따뜻한 색으로 오려 내 차가운 회색 위의 검은 도트 글자에 엮습니다.",
+    "look": "위쪽은 원래 사진 그대로 두고 촬영의 느낌을 남기며, 여기에 글자를 더하지 않습니다. 아래쪽은 핵심 주체를 배경에서 오려 내고 사진의 세부를 남긴 채, 사진의 주색을 끌어올린 단일한 형광 따뜻한 색으로 바꿔 중심축에 좌우 맞춰 세웁니다. 순검정의 도트 매트릭스 고정폭 글자가 주체의 앞뒤로 엇갈려 겹치고, 바닥은 차가운 회색의 중간 톤이며, 대비는 세고 색은 차갑고 절제되어 있습니다. 글자는 역 안내판처럼 양쪽 끝을 맞추고 주체 자리에서 행을 끊으며, 제목은 사진 속 구체적인 물건이나 동작이나 장소를 취하고 화살표와 번호를 붙이며, 아래에는 작은 칸의 전시 주석을 두고 감상은 쓰지 않고, 언어는 가리지 않으며 중국어를 쓰면 간체이고 영어는 곁들임만 하며, 그림과 글자는 아래쪽 한가운데에 있고 여백이 분명히 더 많으며 위 여백이 아래보다 넓고, 가장자리는 고르게 비워 끝에 닿지 않으며 빈자리에 장식은 넣지 않고 이성적인 스위스 격자로 놓입니다.",
+    "traits": [
+      "단일한 형광 따뜻한 오려 내기",
+      "차가운 회색 바닥과 순검정",
+      "앞뒤로 엮인 도트 고정폭 글자",
+      "중심에서 끊기는 전시 주석",
+      "그림보다 많은 여백"
+    ],
+    "good": [
+      "윤곽이 분명해 따로 오려 낼 수 있는 하나: 사람, 고양이, 의자, 자동차",
+      "주색이 분명한 사진. 그 색이 형광의 따뜻한 색이 됩니다",
+      "한 가지로 충분한 장면: 길가의 자동차, 창가의 화분"
+    ],
+    "poor": [
+      "아래쪽에 거리 전체, 배경 전체, 여러 사람을 남기고 싶은 경우. 남는 것은 핵심 주체뿐입니다",
+      "여러 색, 손글씨, 감상 문장, 여백의 장식을 더하고 싶은 경우",
+      "사진의 세부가 없는 평평한 실루엣, 또는 글자 행이 주체 자리에서 끊기지 않기를 바라는 경우"
+    ]
+  },
+  "ar": {
+    "name": "حروف نقطية فلورية",
+    "tagline": "يقطع عنصر الصورة بدرجة فلورية دافئة واحدة وينسجه في حروف نقطية سوداء على رمادي بارد.",
+    "look": "يُبقي النصف العلوي الصورة كما هي، بمظهرها الفوتوغرافي، ومن دون كلمات تُضاف إليه. يقطع النصف السفلي العنصر الأساسي من خلفيته ويُبقي تفصيله الفوتوغرافي، ويحوّله إلى درجة فلورية دافئة مفردة مأخوذة من لون الصورة الغالب ومدفوعة إلى تشبع عالٍ، ويقف على المحور في توازن متماثل. تتداخل حروف نقطية أحادية المسافة، سوداء خالصة كحروف لوحة محطة، أمام العنصر وخلفه، على أرضية رمادية باردة متوسطة الدرجة، بتباين قوي ولون بارد متحفّظ. تُحاذى الأسطر من الطرفين وتنفرج حول العنصر، ويسمّي العنوان شيئاً أو حركة أو مكاناً بعينه من الصورة مع سهم ورقم، وتقوم أعمدة صغيرة في الأسفل كبطاقة معرض بلا خواطر؛ واللغة غير محددة، والصينية إن وُجدت بالمبسّطة، والإنجليزية مرافقة فقط، والمجموعة في وسط النصف السفلي، والفراغ أوضح من الصورة والحرف، والأعلى أوسع من الأسفل، والهوامش متساوية لا يمسّها شيء ولا زخرفة في الخالي، في شبكة سويسرية عقلانية.",
+    "traits": [
+      "قصّ فلوري دافئ مفرد",
+      "أرضية رمادية باردة وسواد خالص",
+      "حروف نقطية تتداخل أماماً وخلفاً",
+      "سطور تنفرج حول المحور",
+      "فراغ أوضح من الحرف"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يمكن قصه: شخص، قطة، كرسي، سيارة",
+      "صورة لها لون غالب واضح، يصير الدرجة الفلورية الدافئة",
+      "مشهد يكفي عنه شيء واحد: سيارة بجانب طريق، نبتة عند نافذة"
+    ],
+    "poor": [
+      "طلب الإبقاء على شارع كامل أو خلفية كاملة أو حشد في النصف السفلي، إذ لا يبقى إلا العنصر الأساسي",
+      "طلب ألوان عدة أو حروفاً مكتوبة باليد أو عبارة تأمل أو زخرفة في الفراغ",
+      "طلب صورة ظلية مسطحة بلا تفصيل فوتوغرافي، أو أسطر لا تنفرج حول العنصر"
+    ]
+  }
+}
